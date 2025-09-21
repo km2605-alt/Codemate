@@ -1,0 +1,1 @@
+This is the sandbox directory for your web terminal. All commands are executed here. You can create, list, and remove files and folders safely in this directory.
